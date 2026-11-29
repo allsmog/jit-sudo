@@ -1,4 +1,6 @@
-# JIT Sudo - Just-In-Time Sudo Access System
+# JIT Sudo for Linux
+
+[![License MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 ## What is JIT Sudo?
 
